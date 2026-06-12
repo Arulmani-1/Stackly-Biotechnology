@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign up for your Stackly researcher portal.">
+  <title>Create Account - Stackly</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/corporate.css">
+  <link rel="shortcut icon" href="images/stackly-logo.png" type="image/png">
+</head>
+<body>
+
+  <div class="split-layout">
+    <!-- Left Side: Branding and Background -->
+    <div class="split-left">
+      <img src="images/biotech-2.png" alt="Stackly Background" class="split-bg">
+      <div class="split-left-content">
+        <div style="display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 1.5rem;">
+          <img src="images/stackly-icon.png" alt="Stackly Icon" style="height: 54px;">
+          <span style="font-size: 2.8rem; font-weight: 700; color: #fff; letter-spacing: -0.5px; line-height: 1;">Stack<span style="color: #00E5FF;">ly</span></span>
+        </div>
+        <p class="welcome-text">Looks like you're new here!</p>
+        <h2>Join our group in few minutes! Sign up with your details to get started</h2>
+      </div>
+    </div>
+    
+    <!-- Right Side: Signup Form -->
+    <div class="split-right">
+      <div class="auth-form-container">
+        <div class="auth-header">
+          <h2>Create an Account</h2>
+          <p>Already have an account? <a href="login.html">Sign In</a></p>
+        </div>
+        
+        <form id="signup-form">
+          <!-- Full Name -->
+          <div class="form-group">
+            <label class="form-label" for="signup-name">Full Name</label>
+            <input type="text" id="signup-name" class="form-control" placeholder="Enter Full Name" required>
+          </div>
+
+          <!-- Role Dropdown -->
+          <div class="form-group">
+            <label class="form-label">Role</label>
+            <div class="custom-select-wrapper">
+              <div class="custom-select">
+                <div class="custom-select__trigger">
+                  <span>Select Your Role</span> 
+                  <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="custom-options">
+                  <div class="custom-option" data-value="researcher">Researcher</div>
+                  <div class="custom-option" data-value="patient">Patient</div>
+                </div>
+                <input type="hidden" name="role" required>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Organization -->
+          <div class="form-group">
+            <label class="form-label" for="signup-org">Organization</label>
+            <input type="text" id="signup-org" class="form-control" placeholder="Enter Your Organization">
+          </div>
+          
+          <!-- Password -->
+          <div class="form-group">
+            <label class="form-label" for="signup-password">Password</label>
+            <input type="password" id="signup-password" class="form-control" placeholder="Enter Password" required>
+          </div>
+
+          <!-- Confirm Password -->
+          <div class="form-group">
+            <label class="form-label" for="signup-confirm-password">Confirm Password</label>
+            <input type="password" id="signup-confirm-password" class="form-control" placeholder="Confirm Password" required>
+          </div>
+          
+          <!-- Terms Checkbox -->
+          <div class="form-group" style="margin-top: 1.5rem; margin-bottom: 1.5rem;">
+            <label class="checkbox-wrap" style="font-size: 0.75rem;">
+              <input type="checkbox" required> 
+              <span>By creating an account, you agree to Stackly <a href="#">Terms</a> and <a href="#">Privacy Policy</a></span>
+            </label>
+          </div>
+          
+          <!-- Submit -->
+          <button type="submit" class="btn btn-primary">Create Account</button>
+          
+          <div class="auth-divider">Or create with</div>
+          
+          <div class="social-logins">
+            <button type="button" class="btn btn-outline" onclick="window.location.href='404.html'">
+              <i class="fa-brands fa-facebook" style="color: #1877F2; margin-right: 8px;"></i> Facebook
+            </button>
+            <button type="button" class="btn btn-outline" onclick="window.location.href='404.html'">
+              <i class="fa-brands fa-google" style="color: #DB4437; margin-right: 8px;"></i> Google
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/corporate.js"></script>
+</body>
+</html>

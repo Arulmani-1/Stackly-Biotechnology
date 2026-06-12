@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Telemedicine - Stackly</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/corporate.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <div class="sidebar-overlay"></div>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <i class="fa-solid fa-book-open"></i>
+        Stkly Researcher
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="sidebar-link">
+          <i class="fa-regular fa-file-lines"></i> Laboratory Results
+        </a>
+        <a href="telemedicine.html" class="sidebar-link active">
+          <i class="fa-solid fa-heart-pulse"></i> Telemedicine
+        </a>
+        <a href="clinical-trials.html" class="sidebar-link">
+          <i class="fa-solid fa-crosshairs"></i> Clinical Trials
+        </a>
+        <a href="#" class="sidebar-link">
+          <i class="fa-regular fa-credit-card"></i> Billing & Grants
+        </a>
+        <a href="#" class="sidebar-link">
+          <i class="fa-solid fa-gear"></i> Profile Settings
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- Header -->
+      <header class="dashboard-header">
+        <div class="user-info">
+          Welcome back, Dr.
+        </div>
+        <div class="header-actions">
+          <span class="user-email">admin@stackly.com</span>
+          <a href="home.html" class="btn btn-primary" style="width: auto; padding: 0.5rem 1.25rem;">Logout</a>
+          <button class="mobile-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Body -->
+      <div class="dashboard-body">
+        <div class="page-header">
+          <h1 class="page-title">Telemedicine & Consultations</h1>
+          <button class="btn btn-primary btn-sm" style="width: auto;">New Appointment</button>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 340px 340px; gap: 1.5rem;">
+          <!-- Card 1 -->
+          <div class="card p-card">
+            <h3 class="card-header-title">Next Scheduled</h3>
+            <div style="background-color: rgba(0, 229, 255, 0.05); border-radius: 12px; padding: 1.25rem; margin-bottom: 1.5rem;">
+              <div class="appointment-box" style="margin-bottom: 0;">
+                <div class="date-badge" style="background-color: var(--c-dark-blue); border: 1px solid var(--c-border); box-shadow: 0 8px 20px rgba(0, 229, 255, 0.15);">
+                  <div class="month">OCT</div>
+                  <div class="day">22</div>
+                </div>
+                <div class="appointment-info">
+                  <div class="doctor-name">Dr. Sarah Jenkins</div>
+                  <div class="appointment-type">Video Sync - Virology Ethics</div>
+                  <div class="appointment-time">14:30 PM (EST)</div>
+                </div>
+              </div>
+            </div>
+            <button class="btn btn-outline" style="display: block; width: 100%; padding: 0.875rem;">Join Meeting Room</button>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="card p-card">
+            <h3 class="card-header-title">Consultation History</h3>
+            <div class="history-list">
+              <div class="history-item">
+                <a href="#" class="history-link">Trial Recruitment Sync</a>
+                <span class="history-date">Oct 15</span>
+              </div>
+              <div class="history-item">
+                <a href="#" class="history-link">Safety Monitoring Board</a>
+                <span class="history-date">Oct 08</span>
+              </div>
+              <div class="history-item">
+                <a href="#" class="history-link">Lab Infrastructure Review</a>
+                <span class="history-date">Sep 22</span>
+              </div>
+              <div class="history-action">
+                <a href="#">View All History &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  
+  <script src="js/corporate.js"></script>
+</body>
+</html>

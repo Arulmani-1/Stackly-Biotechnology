@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Oops! The page you are looking for at Stackly Biotechnology does not exist. Back to safety.">
+  <title>404 - Page Not Found | Stackly</title>
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Style Sheets -->
+  <link rel="stylesheet" href="css/loader.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="images/stackly-logo.png" type="image/png">
+</head>
+
+<body style="overflow: hidden;">
+
+  <!-- ==========================================================================
+       1. Preloading Screen
+       ========================================================================== -->
+  <div class="page-loader">
+    <div class="loader-container">
+      <div class="loader-glow"></div>
+      <svg class="progress-ring" width="160" height="160">
+        <defs>
+          <linearGradient id="loaderGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00D084" />
+            <stop offset="100%" stop-color="#00E5FF" />
+          </linearGradient>
+        </defs>
+        <circle class="progress-ring-circle-bg" stroke="rgba(255, 255, 255, 0.03)" stroke-width="4" fill="transparent"
+          r="65" cx="80" cy="80" />
+        <circle class="progress-ring-circle" stroke-width="4" fill="transparent" r="65" cx="80" cy="80" />
+      </svg>
+      <img src="images/stackly-icon.png" alt="Stackly Icon" class="loader-logo">
+    </div>
+    <div class="loader-text-container">
+      <div class="loader-percentage">0%</div>
+      <div class="loader-status">Initializing Core Systems</div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       2. 404 Content Section
+       ========================================================================== -->
+  <section class="error-body">
+    <!-- Interactive Molecular Mesh Canvas -->
+    <canvas id="error-canvas"
+      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none;"></canvas>
+
+    <div class="glow-accent" style="top: 20%; left: 20%; width: 450px; height: 450px; opacity: 0.15; z-index: 2;"></div>
+    <div class="glow-accent" style="bottom: 20%; right: 20%; width: 450px; height: 450px; opacity: 0.15; z-index: 2;">
+    </div>
+
+    <div class="error-container">
+      <div class="logo-brand scroll-reveal reveal-fade-up active" style="justify-content: center; margin-bottom: 30px;">
+        <img src="images/stackly-icon.png" alt="Stackly Icon" class="logo-icon" style="height: 48px;">
+        <span class="brand-text" style="font-size: 2.2rem;">Stack<span class="brand-accent">ly</span></span>
+      </div>
+
+      <div class="error-code scroll-reveal reveal-zoom-in active">404</div>
+
+      <h2 class="error-title scroll-reveal reveal-fade-up active">Page Not Found</h2>
+      <p class="error-text scroll-reveal reveal-fade-up active">
+        Oops! The page you're looking for doesn't exist. It might have been relocated, or the sequence address was
+        invalid.
+      </p>
+
+      <div class="error-buttons scroll-reveal reveal-fade-up active" style="z-index: 10; position: relative;">
+        <a href="home.html" class="btn btn-primary">Back to Home</a>
+        <a href="contact.html" class="btn btn-secondary">Contact Support</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       3. Scripts & Canvas Molecular Mesh System
+       ========================================================================== -->
+  <script src="js/loader.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const canvas = document.getElementById('error-canvas');
+      if (canvas) {
+        const ctx = canvas.getContext('2d');
+        let width = canvas.width = window.innerWidth;
+        let height = canvas.height = window.innerHeight;
+
+        window.addEventListener('resize', () => {
+          width = canvas.width = window.innerWidth;
+          height = canvas.height = window.innerHeight;
+        });
+
+        // Generate particle nodes representing molecular bonds
+        const nodes = [];
+        const maxNodes = 60;
+        const maxDist = 125;
+
+        for (let i = 0; i < maxNodes; i++) {
+          nodes.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            vx: (Math.random() * 0.8 - 0.4),
+            vy: (Math.random() * 0.8 - 0.4),
+            radius: Math.random() * 3 + 1
+          });
+        }
+
+        function animate() {
+          ctx.clearRect(0, 0, width, height);
+
+          // Move nodes
+          nodes.forEach(n => {
+            n.x += n.vx;
+            n.y += n.vy;
+
+            // Bounce on boundaries
+            if (n.x < 0 || n.x > width) n.vx *= -1;
+            if (n.y < 0 || n.y > height) n.vy *= -1;
+          });
+
+          // Draw connections
+          for (let i = 0; i < maxNodes; i++) {
+            const n1 = nodes[i];
+
+            // Draw node circle
+            ctx.beginPath();
+            ctx.arc(n1.x, n1.y, n1.radius, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(0, 229, 255, 0.4)';
+            ctx.fill();
+
+            for (let j = i + 1; j < maxNodes; j++) {
+              const n2 = nodes[j];
+              const dx = n1.x - n2.x;
+              const dy = n1.y - n2.y;
+              const dist = Math.sqrt(dx * dx + dy * dy);
+
+              if (dist < maxDist) {
+                // Line opacity scales based on closeness
+                const alpha = (maxDist - dist) / maxDist * 0.25;
+                ctx.beginPath();
+                ctx.moveTo(n1.x, n1.y);
+                ctx.lineTo(n2.x, n2.y);
+
+                const grad = ctx.createLinearGradient(n1.x, n1.y, n2.x, n2.y);
+                grad.addColorStop(0, `rgba(0, 229, 255, ${alpha})`);
+                grad.addColorStop(1, `rgba(0, 208, 132, ${alpha})`);
+
+                ctx.strokeStyle = grad;
+                ctx.lineWidth = 1;
+                ctx.stroke();
+              }
+            }
+          }
+
+          requestAnimationFrame(animate);
+        }
+
+        animate();
+      }
+    });
+  </script>
+</body>
+
+</html>

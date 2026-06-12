@@ -1,0 +1,287 @@
+/* 
+  Stackly Biotechnology - Responsive Stylesheet
+  Breakpoints: 1440px, 992px, 768px, 480px
+*/
+
+/* ==========================================================================
+   Laptop Screens (max-width: 1440px)
+   ========================================================================== */
+@media (max-width: 1440px) {
+  .hero-title {
+    font-size: 3.25rem;
+  }
+}
+
+/* ==========================================================================
+   Medium / Large Screens (max-width: 1199px)
+   ========================================================================== */
+@media (max-width: 1199px) {
+  .hero-title {
+    font-size: 2.85rem;
+  }
+
+  .about-grid {
+    gap: 40px;
+  }
+
+  .services-grid,
+  .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.2fr 0.8fr 1.2fr 0.8fr;
+    gap: 30px;
+  }
+}
+
+/* ==========================================================================
+   Tablets (max-width: 1199px)
+   ========================================================================== */
+@media (max-width: 1199px) {
+  .section-padding {
+    padding: 80px 0;
+  }
+
+  .section-title {
+    font-size: 2.2rem;
+  }
+
+  /* Hamburger and Mobile Drawer */
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(7, 11, 20, 0.98);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-left: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    padding: 60px 40px;
+    transform: translateX(100%);
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 1000;
+  }
+
+  .nav-menu.active {
+    transform: translateX(0);
+  }
+
+  .nav-actions {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 16px;
+    margin-top: 20px;
+  }
+
+  .nav-actions .btn,
+  .nav-actions .nav-login {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Hero Section Mobile Grid Stack */
+  .hero {
+    padding-top: 140px;
+    min-height: auto;
+    padding-bottom: 80px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 60px;
+  }
+
+  .hero-subtitle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-graphics-container {
+    height: 400px;
+  }
+
+  /* About Grid Mobile Stack */
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .about-visual {
+    order: 2;
+  }
+
+  .about-content {
+    order: 1;
+    text-align: center;
+  }
+
+  .about-pillars {
+    text-align: left;
+  }
+
+  /* Why Choose Us Timeline */
+  .timeline-line,
+  .timeline-progress {
+    left: 24px;
+  }
+
+  .timeline-item {
+    width: 100%;
+    margin-bottom: 50px;
+    padding-left: 60px !important;
+    padding-right: 0 !important;
+    text-align: left !important;
+  }
+
+  .timeline-dot {
+    left: 14px !important;
+    right: auto !important;
+  }
+
+  /* Tech Grid Stack */
+  .tech-grid {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .tech-visual {
+    height: 320px;
+  }
+
+  /* Contact Stack */
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  /* Footer layout */
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+/* ==========================================================================
+   Mobile Devices (max-width: 767px)
+   ========================================================================== */
+@media (max-width: 767px) {
+  .hero-title {
+    font-size: 2.35rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+    max-width: 280px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .services-grid,
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-group-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .testimonial-card {
+    padding: 30px 20px;
+  }
+
+  .client-feedback {
+    font-size: 1rem;
+  }
+
+  .tech-list {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-col:last-child {
+    grid-column: span 1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-legal-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .error-code {
+    font-size: 6rem;
+  }
+
+  .error-title {
+    font-size: 1.6rem;
+  }
+}
+
+/* ==========================================================================
+   Small Mobile Devices (max-width: 480px)
+   ========================================================================== */
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .about-visual {
+    grid-template-columns: 1fr;
+  }
+
+  .floating-card {
+    width: 220px;
+    padding: 16px;
+  }
+
+  .floating-card-1 {
+    left: 0;
+  }
+
+  .floating-card-2 {
+    right: 0;
+  }
+
+  .error-buttons {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .error-buttons .btn {
+    width: 100%;
+    max-width: 240px;
+  }
+}

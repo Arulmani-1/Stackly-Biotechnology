@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Read the latest research papers, biotechnology findings, genomic analytics updates, and AI drug discovery studies from Stackly.">
+  <title>Blog - Stackly Scientific Publications & Insights</title>
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Style Sheets -->
+  <link rel="stylesheet" href="css/loader.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Favicon Placeholder -->
+  <link rel="shortcut icon" href="images/stackly-logo.png" type="image/png">
+</head>
+
+<body class="blog-page">
+
+  <!-- Custom Cursor Glow Element -->
+  <div class="cursor-glow"></div>
+
+  <!-- ==========================================================================
+       1. Preloading Screen
+       ========================================================================== -->
+  <div class="page-loader">
+    <div class="loader-container">
+      <div class="loader-glow"></div>
+      <svg class="progress-ring" width="160" height="160">
+        <defs>
+          <linearGradient id="loaderGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00D084" />
+            <stop offset="100%" stop-color="#00E5FF" />
+          </linearGradient>
+        </defs>
+        <circle class="progress-ring-circle-bg" stroke="rgba(255, 255, 255, 0.03)" stroke-width="4" fill="transparent"
+          r="65" cx="80" cy="80" />
+        <circle class="progress-ring-circle" stroke-width="4" fill="transparent" r="65" cx="80" cy="80" />
+      </svg>
+      <img src="images/stackly-icon.png" alt="Stackly Icon" class="loader-logo">
+    </div>
+    <div class="loader-text-container">
+      <div class="loader-percentage">0%</div>
+      <div class="loader-status">Initializing Core Systems</div>
+    </div>
+  </div>
+
+
+  <!-- ==========================================================================
+       2. Sticky Header Navbar
+       ========================================================================== -->
+  <header class="header">
+    <div class="container">
+      <div class="logo-wrapper">
+        <a href="home.html" class="logo-brand">
+          <img src="images/stackly-logo.png" alt="Stackly Logo" class="logo-icon">
+        </a>
+      </div>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="home.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="blog.html" class="nav-link active">Blog</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="nav-actions">
+            <a href="login.html" class="nav-login">Login</a>
+            <a href="contact.html" class="btn btn-primary">Get Started</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       3. Page Banner
+       ========================================================================== -->
+  <section class="page-banner">
+    <div class="glow-accent" style="top: -20%; right: 20%; width: 500px; height: 500px;"></div>
+    <div class="container">
+      <div class="banner-content scroll-reveal reveal-fade-up">
+        <div class="section-badge">Publications</div>
+        <h1 class="banner-title">Scientific Insights</h1>
+        <div class="banner-breadcrumbs">
+          <a href="home.html">Home</a>
+          <span class="separator"><i class="fa-solid fa-chevron-right"></i></span>
+          <span class="active">Blog</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       4. Blog Cards Grid Section
+       ========================================================================== -->
+  <section class="section-padding blog-page-section">
+    <div class="glow-accent" style="bottom: 15%; left: 5%; width: 350px; height: 350px;"></div>
+    <div class="container">
+      <div class="blog-grid"
+        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px;">
+
+        <!-- Blog Card 1 -->
+        <article class="blog-card scroll-reveal reveal-fade-up">
+          <div class="blog-image-wrapper" style="width: 100%; height: 220px; overflow: hidden; position: relative;">
+            <img src="images/hero-float-1.png" alt="DNA Strand" class="blog-image"
+              style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+            <div class="blog-image-overlay"></div>
+            <span class="blog-badge">Biotech Future</span>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span><i class="fa-regular fa-calendar"></i> June 12, 2026</span>
+              <span><i class="fa-regular fa-user"></i> Dr. Sarah Jenkins</span>
+            </div>
+            <h3 class="blog-card-title">The Future of Biotechnology & Molecular Modeling</h3>
+            <p class="blog-card-text">
+              How synthetic biology pipelines and complex molecular graphics are helping research centers engineer
+              custom enzyme strings to resolve environmental plastic waste.
+            </p>
+            <a href="404.html" class="blog-btn">Read Full Article <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Blog Card 2 -->
+        <article class="blog-card scroll-reveal reveal-fade-up" style="transition-delay: 0.05s;">
+          <div class="blog-image-wrapper" style="width: 100%; height: 220px; overflow: hidden; position: relative;">
+            <img src="images/hero-main.png" alt="AI in Healthcare" class="blog-image"
+              style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+            <div class="blog-image-overlay"></div>
+            <span class="blog-badge">AI Healthcare</span>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span><i class="fa-regular fa-calendar"></i> May 28, 2026</span>
+              <span><i class="fa-regular fa-user"></i> Marcus Thorne</span>
+            </div>
+            <h3 class="blog-card-title">Integrating AI Models into Medical Diagnostics</h3>
+            <p class="blog-card-text">
+              An analysis of neural network classifiers processing medical imagery and assay grids, resulting in earlier
+              detections of systemic tumor developments.
+            </p>
+            <a href="404.html" class="blog-btn">Read Full Article <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Blog Card 3 -->
+        <article class="blog-card scroll-reveal reveal-fade-up" style="transition-delay: 0.1s;">
+          <div class="blog-image-wrapper" style="width: 100%; height: 220px; overflow: hidden; position: relative;">
+            <img src="images/biotech-1.png" alt="Genomics" class="blog-image"
+              style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+            <div class="blog-image-overlay"></div>
+            <span class="blog-badge">Genomics</span>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span><i class="fa-regular fa-calendar"></i> May 14, 2026</span>
+              <span><i class="fa-regular fa-user"></i> Prof. Aaron Vance</span>
+            </div>
+            <h3 class="blog-card-title">The Genomics Revolution: Unlocking Base Pairs</h3>
+            <p class="blog-card-text">
+              Understanding how automated pipeline tools align trillions of genetic sequences, offering scientists
+              visual guides to isolate ancestral variant markers.
+            </p>
+            <a href="404.html" class="blog-btn">Read Full Article <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Blog Card 4 -->
+        <article class="blog-card scroll-reveal reveal-fade-up" style="transition-delay: 0.15s;">
+          <div class="blog-image-wrapper" style="width: 100%; height: 220px; overflow: hidden; position: relative;">
+            <img src="images/biotech-2.png" alt="Drug Discovery" class="blog-image"
+              style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+            <div class="blog-image-overlay"></div>
+            <span class="blog-badge">Drug Discovery</span>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span><i class="fa-regular fa-calendar"></i> April 29, 2026</span>
+              <span><i class="fa-regular fa-user"></i> Dr. Elena Rostova</span>
+            </div>
+            <h3 class="blog-card-title">Modern Drug Discovery: Computational Docking</h3>
+            <p class="blog-card-text">
+              An overview of binding simulations that map compound docking structures mathematically, reducing
+              scientific failure percentages prior to clinical trials.
+            </p>
+            <a href="404.html" class="blog-btn">Read Full Article <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Blog Card 5 -->
+        <article class="blog-card scroll-reveal reveal-fade-up" style="transition-delay: 0.2s;">
+          <div class="blog-image-wrapper" style="width: 100%; height: 220px; overflow: hidden; position: relative;">
+            <img src="images/biotech-3.png" alt="Clinical Tech" class="blog-image"
+              style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+            <div class="blog-image-overlay"></div>
+            <span class="blog-badge">Clinical Tech</span>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span><i class="fa-regular fa-calendar"></i> April 12, 2026</span>
+              <span><i class="fa-regular fa-user"></i> Marcus Vance</span>
+            </div>
+            <h3 class="blog-card-title">Next-Gen Clinical Platforms and Security Protocols</h3>
+            <p class="blog-card-text">
+              Deploying decentralised ledger keys and advanced access profiles to shield patient health records while
+              maintaining quick medical query speeds.
+            </p>
+            <a href="404.html" class="blog-btn">Read Full Article <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Blog Card 6 -->
+        <article class="blog-card scroll-reveal reveal-fade-up" style="transition-delay: 0.25s;">
+          <div class="blog-image-wrapper" style="width: 100%; height: 220px; overflow: hidden; position: relative;">
+            <img src="images/biotech-4.png" alt="Automation" class="blog-image"
+              style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+            <div class="blog-image-overlay"></div>
+            <span class="blog-badge">Automation</span>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span><i class="fa-regular fa-calendar"></i> March 22, 2026</span>
+              <span><i class="fa-regular fa-user"></i> Prof. Aris Thorne</span>
+            </div>
+            <h3 class="blog-card-title">Research Automation: Robotic Liquid Handlers</h3>
+            <p class="blog-card-text">
+              How linking sample plate microfluidic readers with cloud script templates removes mechanical error and
+              accelerates genomic test pipelines.
+            </p>
+            <a href="404.html" class="blog-btn">Read Full Article <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. Footer Section
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="footer-border"></div>
+    <div class="container">
+
+      <div class="footer-grid">
+        <!-- COLUMN 1: Stackly Logo & Description -->
+        <div class="footer-col">
+          <a href="home.html" class="logo-brand" style="margin-bottom: 20px; align-items: center; text-decoration: none;">
+            <img src="images/stackly-logo.png" alt="Stackly Logo" class="logo-icon" style="height: 38px;">
+          </a>
+          <p class="footer-desc">
+            Leading biotechnology innovation through advanced research, healthcare technology, and AI-powered scientific
+            solutions.
+          </p>
+        </div>
+
+        <!-- COLUMN 2: Quick Links -->
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul class="footer-links"
+            style="list-style: none; margin-top: 20px; display: flex; flex-direction: column; gap: 12px; text-align: left; padding: 0;">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </div>
+
+        <!-- COLUMN 3: Research -->
+        <div class="footer-col">
+          <h5>Research</h5>
+          <ul class="footer-links"
+            style="list-style: none; margin-top: 20px; display: flex; flex-direction: column; gap: 12px; text-align: left; padding: 0;">
+            <li><a href="blog.html">Publications</a></li>
+            <li><a href="404.html">Clinical Trials</a></li>
+            <li><a href="404.html">Case Studies</a></li>
+            <li><a href="404.html">Partnerships</a></li>
+            <li><a href="404.html">Innovation Labs</a></li>
+          </ul>
+        </div>
+
+        <!-- COLUMN 4: Contact Details & Social Icons -->
+        <div class="footer-col">
+          <h5>Contact Details</h5>
+          <div class="footer-contact-info" style="margin-top: 20px; display: flex; flex-direction: column; gap: 12px;">
+            <div class="footer-contact-item" style="display: flex; gap: 10px; align-items: flex-start;">
+              <i class="fa-solid fa-location-dot" style="color: var(--primary-cyan); margin-top: 4px;"></i>
+              <span>MMR Complex, Periyakollappatty, Salem - 636008</span>
+            </div>
+            <div class="footer-contact-item" style="display: flex; gap: 10px; align-items: center;">
+              <i class="fa-solid fa-envelope" style="color: var(--primary-cyan);"></i>
+              <span>info@stacklybiotech.com</span>
+            </div>
+            <div class="footer-contact-item" style="display: flex; gap: 10px; align-items: center;">
+              <i class="fa-solid fa-phone" style="color: var(--primary-cyan);"></i>
+              <span>+1 (800) 555-0199</span>
+            </div>
+            <div class="footer-contact-item" style="display: flex; gap: 10px; align-items: center;">
+              <i class="fa-solid fa-clock" style="color: var(--primary-cyan);"></i>
+              <span>Mon - Fri: 8:00 AM - 6:00 PM EST</span>
+            </div>
+          </div>
+          <div class="social-icons" style="margin-top: 20px; display: flex; gap: 12px;">
+            <a href="404.html" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="404.html" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="404.html" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="404.html" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom"
+        style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-light); padding: 30px 0; margin-top: 50px; flex-wrap: wrap; gap: 20px;">
+        <p class="copyright" style="margin: 0;">
+          &copy; 2026 STACKLY Biotechnology. All Rights Reserved.
+        </p>
+        <div class="footer-legal-links" style="display: flex; gap: 24px;">
+          <a href="404.html" style="font-size: 0.85rem; color: var(--text-gray); transition: color 0.3s ease;">Privacy
+            Policy</a>
+          <a href="404.html" style="font-size: 0.85rem; color: var(--text-gray); transition: color 0.3s ease;">Terms &
+            Conditions</a>
+          <a href="404.html" style="font-size: 0.85rem; color: var(--text-gray); transition: color 0.3s ease;">Cookie
+            Policy</a>
+          <a href="404.html" style="font-size: 0.85rem; color: var(--text-gray); transition: color 0.3s ease;">Security
+            Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       6. Back To Top Button
+       ========================================================================== -->
+  <button class="back-to-top" aria-label="Back to Top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- ==========================================================================
+       7. Scripts Execution
+       ========================================================================== -->
+  <script src="js/loader.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

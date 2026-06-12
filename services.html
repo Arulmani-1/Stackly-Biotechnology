@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Explore Stackly's enterprise-level biotechnology services: Bioinformatics, Genomic Analytics, AI Drug Discovery, Lab Automation, Research Intelligence, and Clinical Platforms.">
+  <title>Services - Stackly Biotechnology Solutions</title>
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Style Sheets -->
+  <link rel="stylesheet" href="css/loader.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Favicon Placeholder -->
+  <link rel="shortcut icon" href="images/stackly-logo.png" type="image/png">
+</head>
+
+<body class="services-page">
+
+  <!-- Custom Cursor Glow Element -->
+  <div class="cursor-glow"></div>
+
+  <!-- ==========================================================================
+       1. Preloading Screen
+       ========================================================================== -->
+  <div class="page-loader">
+    <div class="loader-container">
+      <div class="loader-glow"></div>
+      <svg class="progress-ring" width="160" height="160">
+        <defs>
+          <linearGradient id="loaderGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00D084" />
+            <stop offset="100%" stop-color="#00E5FF" />
+          </linearGradient>
+        </defs>
+        <circle class="progress-ring-circle-bg" stroke="rgba(255, 255, 255, 0.03)" stroke-width="4" fill="transparent"
+          r="65" cx="80" cy="80" />
+        <circle class="progress-ring-circle" stroke-width="4" fill="transparent" r="65" cx="80" cy="80" />
+      </svg>
+      <img src="images/stackly-icon.png" alt="Stackly Icon" class="loader-logo">
+    </div>
+    <div class="loader-text-container">
+      <div class="loader-percentage">0%</div>
+      <div class="loader-status">Initializing Core Systems</div>
+    </div>
+  </div>
+
+
+  <!-- ==========================================================================
+       2. Sticky Header Navbar
+       ========================================================================== -->
+  <header class="header">
+    <div class="container">
+      <div class="logo-wrapper">
+        <a href="home.html" class="logo-brand">
+          <img src="images/stackly-logo.png" alt="Stackly Logo" class="logo-icon">
+        </a>
+      </div>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="home.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link active">Services</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="nav-actions">
+            <a href="login.html" class="nav-login">Login</a>
+            <a href="contact.html" class="btn btn-primary">Get Started</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       3. Page Banner
+       ========================================================================== -->
+  <section class="page-banner">
+    <div class="glow-accent" style="top: -20%; left: 30%; width: 500px; height: 500px;"></div>
+    <div class="container">
+      <div class="banner-content scroll-reveal reveal-fade-up">
+        <div class="section-badge">Our Solutions</div>
+        <h1 class="banner-title">Biotechnology Services</h1>
+        <div class="banner-breadcrumbs">
+          <a href="home.html">Home</a>
+          <span class="separator"><i class="fa-solid fa-chevron-right"></i></span>
+          <span class="active">Services</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       4. Services Grid Section
+       ========================================================================== -->
+  <section class="section-padding services-page-section">
+    <div class="glow-accent" style="bottom: 10%; right: 10%; width: 400px; height: 400px;"></div>
+    <div class="container">
+      <div class="services-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+
+        <!-- Service Card 1 -->
+        <div class="glass-card service-card scroll-reveal reveal-fade-up">
+          <div class="service-icon-box">
+            <i class="fa-solid fa-dna"></i>
+          </div>
+          <h3>Genetic Testing</h3>
+          <p>
+            Conduct comprehensive DNA sequence testing to identify hereditary mutations and screen genetic
+            predispositions with high statistical confidence.
+          </p>
+          <ul
+            style="list-style: none; margin-bottom: 24px; font-size: 0.85rem; display: flex; flex-direction: column; gap: 8px; padding: 0; text-align: left;">
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i>
+              Hereditary risk screenings</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i> Dynamic
+              base pair profiling</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i> Targeted
+              genomic sequencing</li>
+          </ul>
+          <a href="contact.html" class="btn btn-secondary" style="width: 100%; font-size: 0.85rem;">Request
+            Consultation</a>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="glass-card service-card scroll-reveal reveal-fade-up" style="transition-delay: 0.05s;">
+          <div class="service-icon-box">
+            <i class="fa-solid fa-magnifying-glass-chart"></i>
+          </div>
+          <h3>Genomic Analytics</h3>
+          <p>
+            Identify genetic variants, mutations, single nucleotide polymorphisms (SNPs), and structural fluctuations.
+            Cross-reference clinical databases with dynamic alignment reports in real-time.
+          </p>
+          <ul
+            style="list-style: none; margin-bottom: 24px; font-size: 0.85rem; display: flex; flex-direction: column; gap: 8px; padding: 0; text-align: left;">
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i> Mutation
+              variant calling</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i>
+              Comparative genome studies</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i>
+              Tumor-normal sequencing</li>
+          </ul>
+          <a href="contact.html" class="btn btn-secondary" style="width: 100%; font-size: 0.85rem;">Request
+            Consultation</a>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="glass-card service-card scroll-reveal reveal-fade-up" style="transition-delay: 0.1s;">
+          <div class="service-icon-box">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <h3>AI Drug Discovery</h3>
+          <p>
+            Accelerate early-stage screening of organic compounds. Our neural network models predict protein folding
+            patterns, molecular bindings, and ADMET toxicity thresholds in silico.
+          </p>
+          <ul
+            style="list-style: none; margin-bottom: 24px; font-size: 0.85rem; display: flex; flex-direction: column; gap: 8px; padding: 0; text-align: left;">
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i> Virtual
+              compound screening</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i> Protein
+              folding simulations</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i> Target
+              binding optimizations</li>
+          </ul>
+          <a href="contact.html" class="btn btn-secondary" style="width: 100%; font-size: 0.85rem;">Request
+            Consultation</a>
+        </div>
+
+        <!-- Service Card 4 -->
+        <div class="glass-card service-card scroll-reveal reveal-fade-up" style="transition-delay: 0.15s;">
+          <div class="service-icon-box">
+            <i class="fa-solid fa-gears"></i>
+          </div>
+          <h3>Bioinformatics Solutions</h3>
+          <p>
+            Deploy automated cloud computing pipelines optimized to process raw NGS, DNA-seq, and RNA-seq arrays.
+            Convert large biological datasets into structured, analysis-ready scientific observations.
+          </p>
+          <ul
+            style="list-style: none; margin-bottom: 24px; font-size: 0.85rem; display: flex; flex-direction: column; gap: 8px; padding: 0; text-align: left;">
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i>
+              FASTQ/BAM file alignment</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i> Custom
+              workflow orchestration</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i>
+              Distributed cluster computing</li>
+          </ul>
+          <a href="contact.html" class="btn btn-secondary" style="width: 100%; font-size: 0.85rem;">Request
+            Consultation</a>
+        </div>
+
+        <!-- Service Card 5 -->
+        <div class="glass-card service-card scroll-reveal reveal-fade-up" style="transition-delay: 0.2s;">
+          <div class="service-icon-box">
+            <i class="fa-solid fa-clipboard-list"></i>
+          </div>
+          <h3>Clinical Research Technology</h3>
+          <p>
+            Deploy centralized clinical trial dashboards that manage patient data, sample distribution paths, and safety
+            validations in a single web interface complying with ISO regulations.
+          </p>
+          <ul
+            style="list-style: none; margin-bottom: 24px; font-size: 0.85rem; display: flex; flex-direction: column; gap: 8px; padding: 0; text-align: left;">
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i>
+              Multi-center trial monitoring</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i> Patient
+              profile encryption</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i>
+              Auditable clinical reports</li>
+          </ul>
+          <a href="contact.html" class="btn btn-secondary" style="width: 100%; font-size: 0.85rem;">Request
+            Consultation</a>
+        </div>
+
+        <!-- Service Card 6 -->
+        <div class="glass-card service-card scroll-reveal reveal-fade-up" style="transition-delay: 0.25s;">
+          <div class="service-icon-box">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <h3>Laboratory Automation</h3>
+          <p>
+            Standardize and automate repetitive robotic liquid handling operations. Seamlessly connect sample management
+            machinery, biosensors, and testing plates into a centralized web API.
+          </p>
+          <ul
+            style="list-style: none; margin-bottom: 24px; font-size: 0.85rem; display: flex; flex-direction: column; gap: 8px; padding: 0; text-align: left;">
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i> Plate
+              reader integrations</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i> Liquid
+              handler control layers</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i> Robotic
+              run-file generation</li>
+          </ul>
+          <a href="contact.html" class="btn btn-secondary" style="width: 100%; font-size: 0.85rem;">Request
+            Consultation</a>
+        </div>
+
+        <!-- Service Card 7 -->
+        <div class="glass-card service-card scroll-reveal reveal-fade-up" style="transition-delay: 0.3s;">
+          <div class="service-icon-box">
+            <i class="fa-solid fa-hand-holding-medical"></i>
+          </div>
+          <h3>Precision Medicine</h3>
+          <p>
+            Design targeted genetic diagnostics and individualized healthcare therapeutics mapped directly to unique
+            base-pair sequences and personal variant markers.
+          </p>
+          <ul
+            style="list-style: none; margin-bottom: 24px; font-size: 0.85rem; display: flex; flex-direction: column; gap: 8px; padding: 0; text-align: left;">
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i> Targeted
+              antibody designs</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i>
+              Genotypic dosage scaling</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i> Cohort
+              variant comparisons</li>
+          </ul>
+          <a href="contact.html" class="btn btn-secondary" style="width: 100%; font-size: 0.85rem;">Request
+            Consultation</a>
+        </div>
+
+        <!-- Service Card 8 -->
+        <div class="glass-card service-card scroll-reveal reveal-fade-up" style="transition-delay: 0.35s;">
+          <div class="service-icon-box">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <h3>Healthcare Analytics</h3>
+          <p>
+            Synthesize unstructured electronic medical records, clinical trial sheets, and laboratory findings into
+            high-throughput diagnostics utilizing custom language models.
+          </p>
+          <ul
+            style="list-style: none; margin-bottom: 24px; font-size: 0.85rem; display: flex; flex-direction: column; gap: 8px; padding: 0; text-align: left;">
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i> EMR
+              chart parsing models</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i> Cohort
+              symptom indexing</li>
+            <li><i class="fa-solid fa-circle-check" style="color: var(--primary-cyan); margin-right: 8px;"></i>
+              Real-time diagnostic triggers</li>
+          </ul>
+          <a href="contact.html" class="btn btn-secondary" style="width: 100%; font-size: 0.85rem;">Request
+            Consultation</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. CTA Segment
+       ========================================================================== -->
+  <section class="section-padding services-cta-section"
+    style="background-color: var(--bg-darker); border-top: 1px solid var(--border-light);">
+    <div class="container">
+      <div style="max-width: 800px; margin: 0 auto; text-align: center;" class="scroll-reveal reveal-fade-up">
+        <h2>Require a Tailored Clinical Platform?</h2>
+        <p style="margin-top: 16px; margin-bottom: 32px; color: var(--text-gray);">
+          We construct bespoke pipelines, algorithm training frameworks, and on-premises laboratory automation
+          integrations based on client technical needs.
+        </p>
+        <a href="contact.html" class="btn btn-primary">Speak to an Architect</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       6. Footer Section
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="footer-border"></div>
+    <div class="container">
+
+      <div class="footer-grid">
+        <!-- COLUMN 1: Stackly Logo & Description -->
+        <div class="footer-col">
+          <a href="home.html" class="logo-brand" style="margin-bottom: 20px; align-items: center; text-decoration: none;">
+            <img src="images/stackly-logo.png" alt="Stackly Logo" class="logo-icon" style="height: 38px;">
+          </a>
+          <p class="footer-desc">
+            Leading biotechnology innovation through advanced research, healthcare technology, and AI-powered scientific
+            solutions.
+          </p>
+        </div>
+
+        <!-- COLUMN 2: Quick Links -->
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul class="footer-links"
+            style="list-style: none; margin-top: 20px; display: flex; flex-direction: column; gap: 12px; text-align: left; padding: 0;">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </div>
+
+        <!-- COLUMN 3: Research -->
+        <div class="footer-col">
+          <h5>Research</h5>
+          <ul class="footer-links"
+            style="list-style: none; margin-top: 20px; display: flex; flex-direction: column; gap: 12px; text-align: left; padding: 0;">
+            <li><a href="blog.html">Publications</a></li>
+            <li><a href="404.html">Clinical Trials</a></li>
+            <li><a href="404.html">Case Studies</a></li>
+            <li><a href="404.html">Partnerships</a></li>
+            <li><a href="404.html">Innovation Labs</a></li>
+          </ul>
+        </div>
+
+        <!-- COLUMN 4: Contact Details & Social Icons -->
+        <div class="footer-col">
+          <h5>Contact Details</h5>
+          <div class="footer-contact-info" style="margin-top: 20px; display: flex; flex-direction: column; gap: 12px;">
+            <div class="footer-contact-item" style="display: flex; gap: 10px; align-items: flex-start;">
+              <i class="fa-solid fa-location-dot" style="color: var(--primary-cyan); margin-top: 4px;"></i>
+              <span>MMR Complex, Periyakollappatty, Salem - 636008</span>
+            </div>
+            <div class="footer-contact-item" style="display: flex; gap: 10px; align-items: center;">
+              <i class="fa-solid fa-envelope" style="color: var(--primary-cyan);"></i>
+              <span>info@stacklybiotech.com</span>
+            </div>
+            <div class="footer-contact-item" style="display: flex; gap: 10px; align-items: center;">
+              <i class="fa-solid fa-phone" style="color: var(--primary-cyan);"></i>
+              <span>+1 (800) 555-0199</span>
+            </div>
+            <div class="footer-contact-item" style="display: flex; gap: 10px; align-items: center;">
+              <i class="fa-solid fa-clock" style="color: var(--primary-cyan);"></i>
+              <span>Mon - Fri: 8:00 AM - 6:00 PM EST</span>
+            </div>
+          </div>
+          <div class="social-icons" style="margin-top: 20px; display: flex; gap: 12px;">
+            <a href="404.html" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="404.html" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="404.html" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="404.html" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom"
+        style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-light); padding: 30px 0; margin-top: 50px; flex-wrap: wrap; gap: 20px;">
+        <p class="copyright" style="margin: 0;">
+          &copy; 2026 STACKLY Biotechnology. All Rights Reserved.
+        </p>
+        <div class="footer-legal-links" style="display: flex; gap: 24px;">
+          <a href="404.html" style="font-size: 0.85rem; color: var(--text-gray); transition: color 0.3s ease;">Privacy
+            Policy</a>
+          <a href="404.html" style="font-size: 0.85rem; color: var(--text-gray); transition: color 0.3s ease;">Terms &
+            Conditions</a>
+          <a href="404.html" style="font-size: 0.85rem; color: var(--text-gray); transition: color 0.3s ease;">Cookie
+            Policy</a>
+          <a href="404.html" style="font-size: 0.85rem; color: var(--text-gray); transition: color 0.3s ease;">Security
+            Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       7. Back To Top Button
+       ========================================================================== -->
+  <button class="back-to-top" aria-label="Back to Top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- ==========================================================================
+       8. Scripts Execution
+       ========================================================================== -->
+  <script src="js/loader.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

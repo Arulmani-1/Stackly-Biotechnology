@@ -1,0 +1,154 @@
+/* 
+  Loader Styling for Stackly Biotechnology Website
+  Full screen overlay with circular progress ring and percentage counter
+*/
+
+.page-loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: #081B33;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow: hidden;
+}
+
+/* Page fade out effect */
+.page-loader.loader-hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* Spinner and Logo Container */
+.loader-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 160px;
+  height: 160px;
+  margin-bottom: 0;
+}
+
+/* Logo centered in loader */
+.loader-logo {
+  width: 75px;
+  height: auto;
+  position: absolute;
+  z-index: 10;
+  filter: drop-shadow(0 0 12px rgba(0, 229, 255, 0.4));
+  animation: logoPulse 2s ease-in-out infinite;
+}
+
+/* SVG Progress Ring */
+.progress-ring {
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+  position: absolute;
+  z-index: 5;
+}
+
+.progress-ring-circle-bg {
+  stroke: rgba(255, 255, 255, 0.03);
+}
+
+.progress-ring-circle {
+  stroke: url(#loaderGradient);
+  stroke-dasharray: 408;
+  /* 2 * PI * r (r=65) */
+  stroke-dashoffset: 408;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.1s linear;
+  filter: drop-shadow(0 0 8px rgba(0, 208, 132, 0.6));
+}
+
+/* Glowing background overlay */
+.loader-glow {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 229, 255, 0.15) 0%, rgba(0, 208, 132, 0.05) 50%, transparent 100%);
+  filter: blur(10px);
+  z-index: 2;
+  animation: glowPulse 2.5s ease-in-out infinite;
+}
+
+/* Percentage and text indicator */
+.loader-text-container {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.loader-percentage {
+  font-family: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.loader-status {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #94a3b8;
+  margin-top: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  animation: textBlink 1.5s infinite;
+}
+
+/* Animations */
+@keyframes logoPulse {
+
+  0%,
+  100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 15px rgba(0, 229, 255, 0.4));
+  }
+
+  50% {
+    transform: scale(1.03);
+    filter: drop-shadow(0 0 25px rgba(0, 208, 132, 0.6));
+  }
+}
+
+@keyframes glowPulse {
+
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+
+  50% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+}
+
+@keyframes textBlink {
+
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}

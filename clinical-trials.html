@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinical Trials - Stackly</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/corporate.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <div class="sidebar-overlay"></div>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <i class="fa-solid fa-book-open"></i>
+        Stkly Researcher
+      </div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="sidebar-link">
+          <i class="fa-regular fa-file-lines"></i> Laboratory Results
+        </a>
+        <a href="telemedicine.html" class="sidebar-link">
+          <i class="fa-solid fa-heart-pulse"></i> Telemedicine
+        </a>
+        <a href="clinical-trials.html" class="sidebar-link active">
+          <i class="fa-solid fa-crosshairs"></i> Clinical Trials
+        </a>
+        <a href="#" class="sidebar-link">
+          <i class="fa-regular fa-credit-card"></i> Billing & Grants
+        </a>
+        <a href="#" class="sidebar-link">
+          <i class="fa-solid fa-gear"></i> Profile Settings
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- Header -->
+      <header class="dashboard-header">
+        <div class="user-info">
+          Welcome back, Dr.
+        </div>
+        <div class="header-actions">
+          <span class="user-email">admin@stackly.com</span>
+          <a href="home.html" class="btn btn-primary" style="width: auto; padding: 0.5rem 1.25rem;">Logout</a>
+          <button class="mobile-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Body -->
+      <div class="dashboard-body">
+        <div class="page-header">
+          <h1 class="page-title">Active Clinical Trials</h1>
+          <div class="header-actions">
+            <button class="btn btn-outline" style="padding: 0.5rem 1rem;">Recruitment Plan</button>
+            <button class="btn btn-primary" style="padding: 0.5rem 1rem; width: auto;">Add New Trial</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>TRIAL TITLE & ID</th>
+                <th>PHASE</th>
+                <th>STATUS</th>
+                <th>ENROLLMENT</th>
+                <th>ACTION</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="fw-bold text-dark">Neuro-Regeneration v2</div>
+                  <div class="text-sm text-light-alt mt-1">ID: #CL-2023-882</div>
+                </td>
+                <td class="text-light-alt fw-medium">Phase III</td>
+                <td><span class="badge badge-primary">OPEN</span></td>
+                <td>
+                  <div class="progress-label" style="color: var(--c-warning);">145/200 Patients</div>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 72.5%; background-color: var(--c-primary-green);"></div>
+                  </div>
+                </td>
+                <td><button class="btn btn-outline btn-sm">Manage</button></td>
+              </tr>
+              
+              <tr>
+                <td>
+                  <div class="fw-bold text-dark">ARX-900 Immunotherapy</div>
+                  <div class="text-sm text-light-alt mt-1">ID: #CL-2023-441</div>
+                </td>
+                <td class="text-light-alt fw-medium">Phase I</td>
+                <td><span class="badge badge-warning">AUDIT</span></td>
+                <td>
+                  <div class="progress-label" style="color: var(--c-warning);">12/50 Patients</div>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 24%; background-color: var(--c-warning);"></div>
+                  </div>
+                </td>
+                <td><button class="btn btn-outline btn-sm">Manage</button></td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="fw-bold text-dark">Type 2 Diabetes Prevention</div>
+                  <div class="text-sm text-light-alt mt-1">ID: #CL-2022-102</div>
+                </td>
+                <td class="text-light-alt fw-medium">Phase II</td>
+                <td><span class="badge badge-gray">CLOSED</span></td>
+                <td>
+                  <div class="progress-label" style="color: var(--c-warning);">450/450 Patients</div>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 100%; background-color: var(--c-primary-green);"></div>
+                  </div>
+                </td>
+                <td><button class="btn btn-outline btn-sm">Archive</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+  
+  <script src="js/corporate.js"></script>
+</body>
+</html>
